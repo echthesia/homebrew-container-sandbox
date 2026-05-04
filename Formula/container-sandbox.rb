@@ -2,7 +2,7 @@ class ContainerSandbox < Formula
   desc "Sandbox environments for AI coding agents (container plugin)"
   homepage "https://github.com/echthesia/container-sandbox"
   url "https://github.com/echthesia/container-sandbox/releases/download/v0.1.0/container-sandbox-v0.1.0-arm64.tar.gz"
-  sha256 "0000000000000000000000000000000000000000000000000000000000000000"
+  sha256 "013b795a355d07c9e28c649873e71c912bf710e77d52db41952ff6542b561e54"
   version "0.1.0"
   license "Apache-2.0"
 
